@@ -1,0 +1,16 @@
+{
+  "name": "spidy",
+  "version": "1.0.0",
+  "description": "SPIDY — swing through the city with web nets and race bot players",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
